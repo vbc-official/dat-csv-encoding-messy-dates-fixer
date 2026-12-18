@@ -1,0 +1,17 @@
+{
+  "name": "dat-csv-encoding-messy-dates-fixer",
+  "displayName": "Resolving UTF-8 BOM, Locale Decimals, and Mixed Date Formats in CSVs (Xử lý lỗi UTF-8 BOM, dấu thập phân vùng và định dạng ngày hỗn độn trong CSV)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-csv-encoding-messy-dates-fixer",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Resolving UTF-8 BOM, Locale Decimals, and Mixed Date Formats in CSVs | Xử lý lỗi UTF-8 BOM, dấu thập phân vùng và định dạng ngày hỗn độn trong CSV - Chẩn đoán và sửa triệt để file CSV",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-csv-encoding-messy-dates-fixer (Xử lý lỗi UTF-8 BOM, dấu thập phân vùng và định dạng ngày hỗn độn trong CSV) to my current task",
+    "Validate inputs and checklist for dat-csv-encoding-messy-dates-fixer"
+  ]
+}
